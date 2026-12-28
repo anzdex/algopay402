@@ -1,0 +1,17 @@
+buyer  (agent) : OKQS47GIROKUGJDE2V5UJAWPG22RIPK6Y7JYM7WRNBB2J5A36ATQDSMA6M
+seller (payTo) : BEXD5YJ3QTWI4J3JXREM4GT256D7LPMVQRN7LJJSGXAEHFAWNSWOZ2NUME
+testnet round  : 70645422
+[agent] 402 received: pay 10000 microAlgos to BEXD5YJ3QTWI4J3JXREM4GT256D7LPMVQRN7LJJSGXAEHFAWNSWOZ2NUME on algorand-testnet
+[agent] signed Algorand payment txid=OFA4UQ6LPDGTGMEVR7LTO7YBJCK5VLXBX4S2UCU5TIIY34UFGPEQ
+[agent] retry -> HTTP 200
+{
+  "pair": "ALGO/USD",
+  "data": {
+    "algorandTestnetLastRound": 70645423
+  },
+  "payment": {
+    "mode": "verify",
+    "txid": "OFA4UQ6LPDGTGMEVR7LTO7YBJCK5VLXBX4S2UCU5TIIY34UFGPEQ"
+  }
+}
+DEMO OK: 402 -> signed Algorand payment -> 200
